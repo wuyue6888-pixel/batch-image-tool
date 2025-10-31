@@ -1,0 +1,58 @@
+{
+  "api_key": "test-api-key",
+  "api_platform": "apicore",
+  "thread_count": 5,
+  "retry_count": 3,
+  "save_path": "./test_images",
+  "image_ratio": "2:3",
+  "current_model": "sora_image",
+  "style_library": {
+    "超写实风格": {
+      "name": "超写实风格",
+      "content": "极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高质量定焦镜头（如85mm f/1.2）的拍摄效果。明亮、均匀，光影过渡微妙且真实，无明显阴影。绝对真实的全彩照片，无任何色彩滤镜。色彩如同在D65标准光源环境下拍摄，白平衡极其精准，所见即所得。色彩干净通透，类似于现代商业广告摄影风格。严禁任何形式的棕褐色调、复古滤镜或暖黄色偏色。画面高度细腻，细节极其丰富，达到8K分辨率的视觉效果。追求极致的清晰度和纹理表现，所有物体的材质质感都应逼真呈现，无噪点，无失真。",
+      "category": "摄影风格",
+      "created_time": "2024-01-01 12:00:00",
+      "usage_count": 30
+    },
+    "动漫风格": {
+      "name": "动漫风格",
+      "content": "二次元动漫风格，色彩鲜艳饱满，线条清晰，具有典型的日式动漫美学特征。人物造型精致，表情生动，背景细腻。",
+      "category": "插画风格",
+      "created_time": "2024-01-01 12:01:00",
+      "usage_count": 1
+    },
+    "油画风格": {
+      "name": "油画风格",
+      "content": "经典油画艺术风格，笔触丰富，色彩层次分明，具有厚重的质感和艺术气息。光影效果自然，构图典雅。",
+      "category": "艺术风格",
+      "created_time": "2024-01-01 12:02:00",
+      "usage_count": 4
+    }
+  },
+  "current_style": "超写实风格",
+  "custom_style_content": "极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高质量定焦镜头（如85mm f/1.2）的拍摄效果。明亮、均匀，光影过渡微妙且真实，无明显阴影。绝对真实的全彩照片，无任何色彩滤镜。色彩如同在D65标准光源环境下拍摄，白平衡极其精准，所见即所得。色彩干净通透，类似于现代商业广告摄影风格。严禁任何形式的棕褐色调、复古滤镜或暖黄色偏色。画面高度细腻，细节极其丰富，达到8K分辨率的视觉效果。追求极致的清晰度和纹理表现，所有物体的材质质感都应逼真呈现，无噪点，无失真。",
+  "window_geometry": {
+    "width": 1707,
+    "height": 996,
+    "x": 7,
+    "y": -7
+  },
+  "category_links": {},
+  "key_library": {
+    "书虫": {
+      "name": "书虫",
+      "api_key": "sk-WK9AGolkki0FRn4IWF8Rd7fusJdL1FqGJsY4T5OhsvRtSL4K",
+      "platform": "apicore",
+      "created_time": "2025-10-08 10:20:11",
+      "last_used": "2025-10-31 16:08:15"
+    },
+    "云雾": {
+      "name": "云雾",
+      "api_key": "sk-q7Cc0UHYnbICFK04G7Pm52iemDNsVG47cRWeqwEd2yTl5MF1",
+      "platform": "云雾",
+      "created_time": "2025-10-08 10:20:36",
+      "last_used": "2025-10-28 19:39:23"
+    }
+  },
+  "current_key_name": "书虫"
+}

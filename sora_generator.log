@@ -1,0 +1,196 @@
+
+2025-10-31 18:19:45,656 - INFO - 分镜号从 '1' 改为 '1'
+2025-10-31 18:19:45,658 - INFO - 分镜号从 '1' 改为 '1'
+2025-10-31 18:19:45,659 - INFO - 首帧提示词已更新: 一只猫在街道上奔跑...
+2025-10-31 18:19:45,661 - INFO - 首帧提示词已更新: 一只猫在街道上奔跑...
+2025-10-31 18:19:45,662 - INFO - 尾帧提示词已更新: 一只猫在街道上奔跑...
+2025-10-31 18:19:45,663 - INFO - 尾帧提示词已更新: 一只猫在街道上奔跑...
+2025-10-31 18:19:45,667 - INFO - 分镜号从 '2' 改为 '2'
+2025-10-31 18:19:45,668 - INFO - 分镜号从 '2' 改为 '2'
+2025-10-31 18:19:45,669 - INFO - 首帧提示词已更新: 一只狗在街道上奔跑...
+2025-10-31 18:19:45,670 - INFO - 首帧提示词已更新: 一只狗在街道上奔跑...
+2025-10-31 18:19:45,671 - INFO - 尾帧提示词已更新: 一只狗在街道上奔跑...
+2025-10-31 18:19:45,672 - INFO - 尾帧提示词已更新: 一只狗在街道上奔跑...
+2025-10-31 18:19:45,676 - INFO - 分镜号从 '5' 改为 '5'
+2025-10-31 18:19:45,677 - INFO - 分镜号从 '5' 改为 '5'
+2025-10-31 18:19:45,678 - INFO - 首帧提示词已更新: 一只青蛙在街道上奔跑...
+2025-10-31 18:19:45,679 - INFO - 首帧提示词已更新: 一只青蛙在街道上奔跑...
+2025-10-31 18:19:45,680 - INFO - 尾帧提示词已更新: 一只青蛙在街道上奔跑...
+2025-10-31 18:19:45,680 - INFO - 尾帧提示词已更新: 一只青蛙在街道上奔跑...
+2025-10-31 18:19:47,621 - INFO - 选中 分镜 5 (当前选中: 1行)
+2025-10-31 18:19:48,593 - INFO - 选中 分镜 2 (当前选中: 2行)
+2025-10-31 18:19:50,617 - INFO - [DEL] selected_rows=[1, 2]
+2025-10-31 18:19:50,617 - INFO - [UI] removeRow(row=2) scene_number=5
+2025-10-31 18:19:50,617 - INFO - [UI] removeRow(row=1) scene_number=2
+2025-10-31 18:19:50,617 - INFO - [REFRESH] 行数变化: 3 -> 1，执行完整刷新
+2025-10-31 18:19:50,618 - INFO - 分镜号从 '1' 改为 '1'
+2025-10-31 18:19:50,620 - INFO - 分镜号从 '1' 改为 '1'
+2025-10-31 18:19:50,621 - INFO - 首帧提示词已更新: 一只猫在街道上奔跑...
+2025-10-31 18:19:50,622 - INFO - 首帧提示词已更新: 一只猫在街道上奔跑...
+2025-10-31 18:19:50,623 - INFO - 尾帧提示词已更新: 一只猫在街道上奔跑...
+2025-10-31 18:19:50,624 - INFO - 尾帧提示词已更新: 一只猫在街道上奔跑...
+2025-10-31 18:19:50,628 - INFO - [DEL] completed - deleted_count=2
+2025-10-31 18:19:52,286 - INFO - [CLICK] start_generate_all_head
+2025-10-31 18:19:52,286 - INFO - [ENTRY] phase=head selected_only=False model=sora_image
+2025-10-31 18:19:52,286 - INFO - [ENTRY] before_commit_editors thread=MainThread
+2025-10-31 18:19:52,286 - INFO - [ENTRY] table_row_count=1
+2025-10-31 18:19:52,286 - INFO - [ENTRY] phase=head selected_only=False target_count=1 model=sora_image api_platform=apicore thread_count=5
+2025-10-31 18:19:52,289 - INFO - [REFRESH] 行数未变: 1，使用单行刷新
+2025-10-31 18:19:52,289 - INFO - [ROW] row=0 overall_status=等待中 phase=head scene_number=1
+2025-10-31 18:19:52,289 - INFO - [BATCH] 开始新批次 - batch_id=9abc5ec9, old_batch=default
+2025-10-31 18:19:52,289 - INFO - [BATCH-START] open_jobs初始化: 0 (基于现有作业上下文)
+2025-10-31 18:19:52,289 - INFO - [BATCH-START] 批次开始 - batch_id=9abc5ec9, phase=head, total=1
+2025-10-31 18:19:52,297 - INFO - [PROGRESS] phase=head done=0/1 success=0 failed=0
+2025-10-31 18:19:52,298 - INFO - [CTX-REGISTER] 注册jobId上下文映射: jobId=1
+2025-10-31 18:19:52,298 - INFO - [CTX-REGISTER] 同步open_jobs: 1 (注册后)
+2025-10-31 18:19:52,298 - INFO - [MINI-FIX] jobId上下文映射已注册: jobId=1, index=0, phase=head
+2025-10-31 18:19:52,298 - INFO - [MINI-FIX] 使用直接QObject槽连接 - jobId=1
+2025-10-31 18:19:52,298 - INFO - [MINI-FIX] 本分支不使用任何 handle_*_callback 变量
+2025-10-31 18:19:52,298 - INFO - [GEN] Semaphore初始化 - permits=5
+2025-10-31 18:19:52,298 - INFO - [PRE-GEN] phase=head, len(image_data_list)=0, model=sora_image, api_url=sk-WK9AGol...
+2025-10-31 18:19:52,298 - INFO - 创建head阶段异步任务: 一只猫在街道上奔跑 极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高..., Future ID: 1861682018496
+2025-10-31 18:19:52,299 - INFO - [MINI-FIX] _execute_async_worker_with_phase使用直接槽连接
+2025-10-31 18:19:52,299 - INFO - [THREAD-FIX] 已在事件循环线程中创建任务: Thread-1 (run_loop)
+2025-10-31 18:19:52,299 - INFO - [GEN] 进入_run_with_semaphore - 线程: Thread-1 (run_loop)
+2025-10-31 18:19:52,299 - INFO - [GEN] 信号量状态 - 当前许可: 5
+2025-10-31 18:19:52,299 - INFO - [GEN] 信号量获取成功，开始执行worker.run()
+2025-10-31 18:19:52,299 - INFO - [FIX] AsyncWorker.run()开始执行 - phase=head, prompt=一只猫在街道上奔跑 极致的超写实主义照片风格，画面呈现出顶级...
+2025-10-31 18:19:52,299 - INFO - [BTN] set_enabled(false) - 生成全部首帧
+2025-10-31 18:19:52,299 - INFO - [MINI-FIX] AsyncWorker使用直接QObject槽连接
+2025-10-31 18:19:52,299 - INFO - [MINI-FIX] Worker直接槽连接完成 - thread=Thread-1 (run_loop)
+2025-10-31 18:19:52,299 - INFO - [WORKER-ENTER] phase=head, prompt=一只猫在街道上奔跑 极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高..., thread=Thread-1 (run_loop)
+2025-10-31 18:19:52,299 - INFO - [WORKER-THREAD-OK] Worker 在 Thread-1 (run_loop) 线程执行
+2025-10-31 18:19:52,299 - INFO - [PROGRESS-FIRST] 即将发送首个进度信号 - prompt=一只猫在街道上奔跑 极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高..., status=生成中..., thread=Thread-1 (run_loop)
+2025-10-31 18:19:52,299 - INFO - [PROGRESS-FIRST] 首个进度信号发送完成 - prompt=一只猫在街道上奔跑 极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高...
+2025-10-31 18:19:52,299 - INFO - [PROGRESS-FIRST] 信号发射确认 - jobId=1, phase=head, landed_on_main_thread=queued
+2025-10-31 18:19:52,299 - INFO - [WORKER-DEBUG] 开始执行 Worker 逻辑 - phase=head, thread=Thread-1 (run_loop)
+2025-10-31 18:19:52,299 - INFO - [WORKER-DEBUG] API 平台: apicore, 模型: sora_image
+2025-10-31 18:19:52,299 - INFO - [WORKER-DEBUG] 提示词长度: 266 字符
+2025-10-31 18:19:52,299 - INFO - [WORKER-CRITICAL] Worker 开始执行 - phase=head, thread=Thread-1 (run_loop)
+2025-10-31 18:19:52,299 - INFO - [WORKER-CRITICAL] Worker 配置 - api_platform=apicore, model=sora_image
+2025-10-31 18:19:52,299 - INFO - [WORKER-CRITICAL] Worker 数据 - image_data_list长度=0, retry_count=3
+2025-10-31 18:19:52,299 - WARNING - [WARN] image_data_list=0，当前请求为纯文本生成（无参考图）
+2025-10-31 18:19:52,299 - INFO - [WORKER-SAFE] 开始安全执行 Worker 主体逻辑 - phase=head
+2025-10-31 18:19:52,299 - INFO - [WORKER-SAFE] API 密钥验证通过 - phase=head
+2025-10-31 18:19:52,299 - INFO - [WORKER-SAFE] 端点选择完成 - phase=head, url=https://api.apicore.ai/v1/chat/completions
+2025-10-31 18:19:52,299 - INFO - [WORKER-SAFE] 请求头准备完成 - phase=head
+2025-10-31 18:19:52,299 - INFO - [WORKER-SAFE] 文本内容构建完成 - phase=head, 内容长度: 266
+2025-10-31 18:19:52,299 - INFO - [WORKER-SAFE] 图片处理完成 - phase=head, 图片数量: 0
+2025-10-31 18:19:52,300 - INFO - [WORKER-SAFE] payload 构建完成 - phase=head, messages数量: 2
+2025-10-31 18:19:52,300 - INFO - [REF] 总图片数量: 0
+2025-10-31 18:19:52,300 - INFO - 发送API请求:
+2025-10-31 18:19:52,300 - INFO - [MODEL] sora_image
+2025-10-31 18:19:52,300 - INFO - [PLATFORM] apicore
+2025-10-31 18:19:52,300 - INFO - [URL] https://api.apicore.ai/v1/chat/completions
+2025-10-31 18:19:52,300 - INFO - URL: https://api.apicore.ai/v1/chat/completions
+2025-10-31 18:19:52,300 - INFO - [GEN][head] 即将发送API: https://api.apicore.ai/v1/chat/completions
+2025-10-31 18:19:52,300 - INFO - [URL] https://api.apicore.ai/v1/chat/completions
+2025-10-31 18:19:52,300 - INFO - [MODEL] sora_image
+2025-10-31 18:19:52,300 - INFO - [PLATFORM] apicore
+2025-10-31 18:19:52,300 - INFO - [CRITICAL] 即将发送实际网络请求 - 阶段: head, 提示词: 一只猫在街道上奔跑 极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高...
+2025-10-31 18:19:52,300 - INFO - [SEND-THREAD-CHECK] 即将发送HTTP请求 - thread=Thread-1 (run_loop), phase=head
+2025-10-31 18:19:52,300 - INFO - [WORKER-DEBUG] 即将进入 HTTP 请求发送阶段 - phase=head, url=https://api.apicore.ai/v1/chat/completions
+2025-10-31 18:19:52,300 - INFO - [WORKER-DEBUG] 请求头已准备好 - Content-Type: application/json
+2025-10-31 18:19:52,300 - INFO - [WORKER-DEBUG] payload 构建完成 - messages 数量: 2
+2025-10-31 18:19:52,300 - INFO - 使用模型: sora_image
+2025-10-31 18:19:52,300 - INFO - API平台: apicore
+2025-10-31 18:19:52,300 - INFO - [DIAGNOSTIC] 进入API发送链路 - 阶段: head, Worker: 1860394282640, 线程: Thread-1 (run_loop)
+2025-10-31 18:19:52,766 - INFO - [WORKER-DEBUG] 即将创建 aiohttp ClientSession - phase=head
+2025-10-31 18:19:52,777 - INFO - SSL上下文已配置 (跳过证书验证)
+2025-10-31 18:19:52,777 - INFO - [WORKER-DEBUG] 创建 ClientSession 完成 - phase=head
+2025-10-31 18:19:52,777 - INFO - [SEND-CONFIRM] phase=head, url=https://api.apicore.ai/v1/chat/completions, model=sora_image
+2025-10-31 18:19:52,777 - INFO - [WORKER-DEBUG] 即将发送 HTTP POST 请求 - phase=head, url=https://api.apicore.ai/v1/chat/completions
+2025-10-31 18:21:18,900 - INFO - [WORKER-DEBUG] HTTP POST 请求成功 - phase=head, status=200
+2025-10-31 18:21:18,900 - INFO - [RESPONSE] HTTP 200 phase=head
+2025-10-31 18:21:19,078 - INFO - [RESPONSE-BODY] {"id":"chatcmpl-89D4DsebHCm5Owd3tD6eBrf1Ayl2s","object":"chat.completion","created":1761906078,"model":"sora_image","choices":[{"index":0,"message":{"role":"assistant","content":"```json\n{\n  \"prompt\": \"一只猫在街道上奔跑 极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高质量定焦镜头（如85mm f/1.2）的拍摄效果。明亮、均匀，光影过渡微妙且真实，无明显阴影。绝对真实的全彩照片，无任何色彩滤镜。色彩如同在D65标准光源环境下拍摄，白平衡极其精准，所见即所得。色彩干净通透，类似于现代商业广告摄影风格。严禁任何形式的棕褐色调、复古滤镜或暖黄色偏色。画面高度细腻，细节极其丰富，达到8K分辨率的视觉效果。追求极致的清晰度和纹理表现，所有物体的材质质感都应逼真呈现，无噪点，无失真。\",\n  \"ratio\": \"2:3\",\n  \"n\": ...
+2025-10-31 18:21:19,079 - INFO - [SAVE-FULL] 保存完整响应：path=C:\Users\wuyue\Desktop\UI测试\responses\head_row1_1761906079_full.md, 完整长度=978, 预览长度=978
+2025-10-31 18:21:19,079 - INFO - [SAVE-FULL] 预览内容：```json
+{
+  "prompt": "一只猫在街道上奔跑 极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高质量定焦镜头（如85mm f/1.2）的拍摄效果。明亮、均匀，光影过渡微妙且真实，无明显阴影。绝对真实的全彩照片，无任何色彩滤镜。色彩如同在D65标准光源环境下拍摄，白平衡极其精准，所见即所得。色彩干净通透，类似于现代商业广告摄影风格。严禁任何形式的棕褐色调、复古滤镜或暖黄色偏色。画面高度细腻，细节极其丰富，达到8K分辨率的视觉效果。追求极致的清晰度和纹理表现，所有物体的材质质感都应逼真呈现，无噪点，无失真。",
+  "ratio": "2:3",
+  "n": 1
+}
+```
+
+>🕐 排队中.
+
+>⚡ 生成中...
+
+>🏃‍ 进度 6.....18....29.....41.....54....67....[100](https://videos.openai.com/az/vg-assets/task_01k8wwg36pfxn85z1vnawkqjv4%2F1761906073_src_0.png?se=2025-11-06T10%3A...
+2025-10-31 18:21:19,079 - WARNING - [P0][FALLBACK-TRIGGER] 新版提取失败，触发旧版兜底 - phase=head
+2025-10-31 18:21:19,079 - INFO - [P0][FALLBACK-MARKDOWN] 命中Markdown格式: \[点击下载\]\((https?://...
+2025-10-31 18:21:19,079 - INFO - [P0][FALLBACK-HIT] 兜底提取成功: https://filesystem.site/cdn/download/20251031/cd1f7c34b40f63634ef877f5c9408d.png...
+2025-10-31 18:21:19,079 - INFO - [EXTRACT] 成功提取图片URL: https://filesystem.site/cdn/download/20251031/cd1f7c34b40f63634ef877f5c9408d.png... phase=head (来源:兜底)
+2025-10-31 18:21:19,079 - INFO - [MINI-FIX][SUCCESS-START] 处理成功信号(最小参数) - prompt=一只猫在街道上奔跑 极致的超写实主义照片风格，画面呈现出顶级数码单反相机（如佳能EOS R5）搭配高..., url=https://filesystem.site/cdn/download/20251031/cd1f..., jobId=1
+2025-10-31 18:21:19,080 - INFO - [GEN] worker.run()执行完成 - 结果: None
+2025-10-31 18:21:19,080 - INFO - [EVENT] UrlExtractedEvent - job_id=1, phase=head, batch_id=9abc5ec9, url=https://filesystem.site/cdn/download/20251031/cd1f...
+2025-10-31 18:21:19,080 - INFO - [FSM-AUTOORDER] enforced seq: waiting->generating - job_id=1
+2025-10-31 18:21:19,080 - INFO - [FSM-AUTOORDER] enforced seq: generating->downloading - job_id=1
+2025-10-31 18:21:19,080 - INFO - [UI-ENTRY] _update_job_ui入口 - job_id=1, phase=head, status=下载中, image_path=None
+2025-10-31 18:21:19,080 - INFO - [SCENE-AUDIT] 场景数据当前状态 - row=0, head_status=等待中, tail_status=等待中
+2025-10-31 18:21:19,080 - INFO - [SCENE-AUDIT] 场景数据当前路径 - head_image=None, tail_image=None
+2025-10-31 18:21:19,080 - INFO - [STATE-UPDATE] 更新行数据 - row=0, phase=head, status=下载中, job_id=1
+2025-10-31 18:21:19,080 - INFO - [STATE-AUDIT] 首帧状态流转: 等待中 -> 下载中 - row=0, job_id=1
+2025-10-31 18:21:19,080 - INFO - [STATE-AUDIT] 首帧路径变更前: None -> 拟变更: None - row=0
+2025-10-31 18:21:19,080 - INFO - [STATE-UPDATE] 首帧状态更新: 等待中 -> 下载中 - row=0
+2025-10-31 18:21:19,080 - INFO - [DL-SUBMIT] 提交下载任务 - job_id=1, phase=head, url=https://filesystem.site/cdn/download/20251031/cd1f...
+2025-10-31 18:21:19,080 - INFO - [DL-SUBMIT] 提交下载任务到后台事件循环: job_id=1, phase=head
+2025-10-31 18:21:19,080 - INFO - [DOWNLOAD-FIX] 下载任务已调度到后台事件循环
+2025-10-31 18:21:19,081 - INFO - [DL-SAVE] 确保保存目录存在: C:/Users/wuyue/Desktop/UI测试/images/测试
+2025-10-31 18:21:19,081 - INFO - [DL-SAVE] 生成文件路径: C:/Users/wuyue/Desktop/UI测试/images/测试\1_head_1761906079081.png
+2025-10-31 18:21:19,093 - INFO - SSL上下文已配置 (跳过证书验证)
+2025-10-31 18:21:19,093 - INFO - [ROW] row=0 overall_status=下载中 phase=head scene_number=1
+2025-10-31 18:21:24,274 - INFO - [DOWNLOAD] 图片下载成功: 1_head_1761906079081.png phase=head
+2025-10-31 18:21:24,274 - INFO - [DL-SAVE] 图片下载绝对路径: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_1761906079081.png
+2025-10-31 18:21:24,274 - INFO - [DL-DONE] 下载成功回调: job_id=1, phase=head
+2025-10-31 18:21:24,274 - INFO - [DOWNLOAD-SIGNAL] 触发下载成功信号: job_id=1, url=https://filesystem.site/cdn/download/20251031/cd1f..., absolute_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_1761906079081.png, phase=head
+2025-10-31 18:21:24,275 - INFO - [DL-DONE] 下载成功最终态处理 - job_id=1, phase=head, reason=download_completed
+2025-10-31 18:21:24,275 - INFO - [CLOSE-ENTRY] CloseEvent入口 - job_id=1, phase=head, success=True
+2025-10-31 18:21:24,275 - INFO - [CLOSE-ENTRY] CloseEvent参数 - absolute_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619, image_url=https://filesystem.site/cdn/download/20251031/cd1f
+2025-10-31 18:21:24,275 - INFO - [PATH-AUDIT-CLOSE] CloseEvent路径选择: absolute_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619, image_url=https://filesystem.site/cdn/download/20251031/cd1f, final_choice=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619
+2025-10-31 18:21:24,275 - INFO - [UI-ENTRY] _update_job_ui入口 - job_id=1, phase=head, status=成功, image_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619
+2025-10-31 18:21:24,275 - INFO - [SCENE-AUDIT] 场景数据当前状态 - row=0, head_status=成功, tail_status=等待中
+2025-10-31 18:21:24,275 - INFO - [SCENE-AUDIT] 场景数据当前路径 - head_image=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619, tail_image=None
+2025-10-31 18:21:24,275 - INFO - [STATE-UPDATE] 更新行数据 - row=0, phase=head, status=成功, job_id=1
+2025-10-31 18:21:24,275 - INFO - [STATE-AUDIT] 首帧状态流转: 成功 -> 成功 - row=0, job_id=1
+2025-10-31 18:21:24,275 - INFO - [STATE-AUDIT] 首帧路径变更前: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619 -> 拟变更: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619 - row=0
+2025-10-31 18:21:24,275 - INFO - [STATE-UPDATE] 首帧状态更新: 成功 -> 成功 - row=0
+2025-10-31 18:21:24,275 - INFO - [PATH-UPDATE] 首帧路径更新执行: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619 -> C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619 - row=0
+2025-10-31 18:21:24,275 - INFO - [STATE-UPDATE] 首帧图片路径更新: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619... - row=0
+2025-10-31 18:21:24,275 - INFO - [PATH-VERIFICATION] 首帧路径更新后验证: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619 - row=0
+2025-10-31 18:21:24,275 - INFO - [STATE-UPDATE] 错误信息清空 - row=0
+2025-10-31 18:21:24,275 - INFO - [PATH-FIX] UI更新使用路径: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619... - job_id=1, phase=head
+2025-10-31 18:21:24,275 - INFO - [BATCH-COUNTER] processed=1, success=1, failed=0, total=1, open_jobs=1 (synced from context_map)
+2025-10-31 18:21:24,275 - INFO - [COUNT] success=1, failed=0, processed=1, cause=dl_done, phase=head, job_id=1
+2025-10-31 18:21:24,276 - INFO - [PROGRESS] 更新顶部统计 - phase=head, reason=dl_done_final
+2025-10-31 18:21:24,276 - INFO - [PROGRESS] 使用控制器统计 - phase=head, processed=1, total=1, success=1, failed=0, open_jobs=1, reason=dl_done_final
+2025-10-31 18:21:24,276 - INFO - [PATH-AUDIT-DL] 下载成功处理-当前SceneData路径: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619 - row=0, phase=head
+2025-10-31 18:21:24,276 - INFO - [PATH-VALIDATION] 检测到绝对路径: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619... - row=0, phase=head
+2025-10-31 18:21:24,276 - INFO - [UI-FIX] 直接更新缩略图: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619... - row=0, phase=head
+2025-10-31 18:21:24,278 - ERROR - [UNCAUGHT] Traceback (most recent call last):
+  File "C:\Users\wuyue\Desktop\UI测试\main.py", line 1270, in _on_download_success
+    self.ui_invoker.update_thumbnail_signal.emit(index, current_image_path, job_id)
+    ^^^^^^^^^^^^^^^
+AttributeError: 'UiInvoker' object has no attribute 'ui_invoker'
+
+2025-10-31 18:21:24,283 - INFO - [PATH-AUDIT-UPDATE] 接收到update_thumbnail_signal - row=0, image_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619, number=1
+2025-10-31 18:21:24,283 - INFO - [PATH-AUDIT-UPDATE] 从job_context获取phase: head, 确定列: 5
+2025-10-31 18:21:24,283 - INFO - [PATH-AUDIT-UPDATE] 即将调用load_and_set_thumbnail - row=0, number=1, column=5, image_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619
+2025-10-31 18:21:24,283 - INFO - [THUMB-ENTRY] load_and_set_thumbnail入口 - row=0, image_number=1, column=5
+2025-10-31 18:21:24,283 - INFO - [PATH-AUDIT-THUMB] 缩略图函数接收到的stored_path: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619 - row=0, column=5, is_head_frame=True
+2025-10-31 18:21:24,284 - INFO - [PATH-AUDIT-THUMB] 场景数据完整路径信息 - head_image=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619, tail_image=None
+2025-10-31 18:21:24,284 - INFO - [PATH-AUDIT-THUMB] 检测到绝对路径 - file_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_1761906079081.png
+2025-10-31 18:21:24,284 - INFO - [PATH-AUDIT-THUMB] 文件存在性检查 - file_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_1761906079081.png, exists=True
+2025-10-31 18:21:24,314 - INFO - [UI-REF][SUCCESS] 缩略图加载成功: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_1761906079081.png
+2025-10-31 18:21:24,315 - INFO - [THUMB-ENTRY] load_and_set_thumbnail入口 - row=0, image_number=1, column=5
+2025-10-31 18:21:24,315 - INFO - [PATH-AUDIT-THUMB] 缩略图函数接收到的stored_path: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619 - row=0, column=5, is_head_frame=True
+2025-10-31 18:21:24,315 - INFO - [PATH-AUDIT-THUMB] 场景数据完整路径信息 - head_image=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_17619, tail_image=None
+2025-10-31 18:21:24,315 - INFO - [PATH-AUDIT-THUMB] 检测到绝对路径 - file_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_1761906079081.png
+2025-10-31 18:21:24,315 - INFO - [PATH-AUDIT-THUMB] 文件存在性检查 - file_path=C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_1761906079081.png, exists=True
+2025-10-31 18:21:24,316 - INFO - [UI-REF][SUCCESS] 缩略图加载成功: C:\Users\wuyue\Desktop\UI测试\images\测试\1_head_1761906079081.png
+2025-10-31 18:21:24,316 - INFO - [ROW] row=0 overall_status=成功 phase=head scene_number=1
+2025-10-31 18:26:08,147 - INFO - [CLEAR] before rows=1
+2025-10-31 18:26:08,147 - INFO - [CLEAR] clearing all data structures
+2025-10-31 18:26:08,147 - INFO - [UI] setRowCount(0) or _full_refresh_table() called
+2025-10-31 18:26:08,147 - INFO - [REFRESH] 行数变化: 1 -> 0，执行完整刷新
+2025-10-31 18:26:08,147 - INFO - [CLEAR] completed - after rows=0
